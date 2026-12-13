@@ -1,4 +1,4 @@
-## Interface: 120007, 120100
+## Interface: 120005, 120007, 120100, 120107
 ## Title: RP Prefix
 ## Notes: A small addon allowing role-players to add prefixes to their /s
 ## Author: Zee (Songzee - Argent Dawn EU)
@@ -8,7 +8,7 @@
 ## X-eMail: cucflavius@gmail.com
 ## X-Website: none
 ## X-License: GPL
-## Version: 1.04
+## Version: 1.07
 
 Button.lua
 RPPrefix.lua
